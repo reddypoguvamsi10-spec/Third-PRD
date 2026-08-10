@@ -1,0 +1,74 @@
+Enter Student id: STU102
+Enter Full Name: siva kumar 
+Enter  age: 22
+Enter Email: siva@gmail.com
+Enter Course Choice: 1
+Enter semester (1-8):  2
+Enter Carrer Goal:Software engineer
+Enter Java marks: 90
+Enter SQL marks: 30
+Enter Web Technology marks: 90
+Enter Aptitude marks: 90
+Enter Communication marks: 90
+enter total classes conducted: 90
+enter classes attended: 90
+totalAssignments: 5 
+Enter assignment score 1: 10
+Enter assignment score 2: 10
+Enter assignment score 3: 10
+Enter assignment score 4: 10
+Enter assignment score 5: 10
+final amount after discount is: 35000.0
+Amount paid 35000
+========================================================
+                 STUDENT SEMESTER REPORT
+========================================================
+Student ID                 :STU102
+Student Name               :siva kumar
+Age                        :22
+Email                      :siva@gmail.com
+Course                     :1
+Semester                   :2
+Career Goal                :Software engineer
+
+---------------- ACADEMIC SUMMARY --------------------
+Java Marks                 :90
+SQL Marks                  :30
+Web Technology Marks       :90
+Aptitude Marks              :90
+Communication Marks        :90
+Total Marks                :390
+Percentage                 :78.0
+Academic Result            :FAILED
+Grade                      :F
+
+---------------- ATTENDANCE SUMMARY ------------------
+Classes Conducted          :90
+Classes Attended           :90
+Attendance Percentage      :100.0
+Attendance Status          :REGULAR
+
+---------------- ASSIGNMENT SUMMARY ------------------
+Valid Assignments          :5
+Assignment Total           :50
+Assignment Average         :10.0
+Assignment Status          :SATISFACTORY
+
+---------------- FEE SUMMARY -------------------------
+Base Semester Fee          :35000
+Scholarship Percentage     :0.0
+Scholarship Amount         :0.0
+Final Payable Fee          :35000.0
+Amount Paid                :35000.0
+Fee Balance                :0.0
+Fee Status                 :PAID
+
+---------------- FINAL STATUS ------------------------
+Semester Clearance         :ACTION REQUIRED
+
+---------------- FAILED CONDITIONS -------------------
+Failed in SQL
+
+---------------- RECOMMENDATIONS ---------------------
+Practice SQL queries and database concepts.
+========================================================

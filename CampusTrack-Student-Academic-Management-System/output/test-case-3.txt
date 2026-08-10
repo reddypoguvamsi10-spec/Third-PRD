@@ -1,0 +1,73 @@
+Enter Student id: STU103
+Enter Full Name: sathish kumar
+Enter  age: 22
+Enter Email: sathishkumar@gmail.com
+Enter Course Choice: 2
+Enter semester (1-8):  4
+Enter Carrer Goal:java developer
+Enter Java marks: 35
+Enter SQL marks: 35
+Enter Web Technology marks: 35
+Enter Aptitude marks: 35
+Enter Communication marks: 35
+enter total classes conducted: 90
+enter classes attended: 90
+totalAssignments: 5
+Enter assignment score 1: 10
+Enter assignment score 2: 10
+Enter assignment score 3: 10
+Enter assignment score 4: 10
+Enter assignment score 5: 10
+final amount after discount is: 30000.0
+Amount paid 30000
+========================================================
+                 STUDENT SEMESTER REPORT
+========================================================
+Student ID                 :STU103
+Student Name               :sathish kumar
+Age                        :22
+Email                      :sathishkumar@gmail.com
+Course                     :2
+Semester                   :4
+Career Goal                :java developer
+
+---------------- ACADEMIC SUMMARY --------------------
+Java Marks                 :35
+SQL Marks                  :35
+Web Technology Marks       :35
+Aptitude Marks              :35
+Communication Marks        :35
+Total Marks                :175
+Percentage                 :35.0
+Academic Result            :FAILED
+Grade                      :F
+
+---------------- ATTENDANCE SUMMARY ------------------
+Classes Conducted          :90
+Classes Attended           :90
+Attendance Percentage      :100.0
+Attendance Status          :REGULAR
+
+---------------- ASSIGNMENT SUMMARY ------------------
+Valid Assignments          :5
+Assignment Total           :50
+Assignment Average         :10.0
+Assignment Status          :SATISFACTORY
+
+---------------- FEE SUMMARY -------------------------
+Base Semester Fee          :30000
+Scholarship Percentage     :0.0
+Scholarship Amount         :0.0
+Final Payable Fee          :30000.0
+Amount Paid                :30000.0
+Fee Balance                :0.0
+Fee Status                 :PAID
+
+---------------- FINAL STATUS ------------------------
+Semester Clearance         :ACTION REQUIRED
+
+---------------- FAILED CONDITIONS -------------------
+Overall percentage is below 40%
+
+---------------- RECOMMENDATIONS ---------------------
+========================================================

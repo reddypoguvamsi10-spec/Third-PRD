@@ -1,0 +1,90 @@
+Enter Student id: STU105
+Enter Full Name:deepika 
+Enter  age: 12
+Inavlid Age 
+Enter  age between 15 and 35: 17
+Enter Email: deepika@gmail.com
+Enter Course Choice: 9
+Invalid course choice. Select 1 to 5:
+Enter Course Choice: 5
+Enter semester (1-8):  9
+Invalid semester. Enter between 1 and 8.
+Enter semester (1-8): 4
+Enter Carrer Goal:java developer
+Enter Java marks: 110
+Invalid marks. Enter a value between 0 and 100.
+Enter Java marks: 77
+Enter SQL marks: 110
+Invalid marks. Enter a value between 0 and 100.
+Enter SQL marks: 99
+Enter Web Technology marks: 110
+Invalid marks. Enter a value between 0 and 100.
+Enter Web Technology marks: 99
+Enter Aptitude marks: 110
+Invalid marks. Enter a value between 0 and 100.
+Enter Aptitude marks: 90
+Enter Communication marks: 110
+Invalid marks. Enter a value between 0 and 100.
+Enter Communication marks: 90
+enter total classes conducted: 100
+enter classes attended: 100
+totalAssignments: 5
+Enter assignment score 1: 10
+Enter assignment score 2: 10
+Enter assignment score 3: -1
+final amount after discount is: 22500.0
+Amount paid 225000
+Invalid amount
+Amount paid 22500
+========================================================
+                 STUDENT SEMESTER REPORT
+========================================================
+Student ID                 :STU105
+Student Name               :deepika 
+Age                        :17
+Email                      :deepika@gmail.com
+Course                     :5
+Semester                   :4
+Career Goal                :java developer
+
+---------------- ACADEMIC SUMMARY --------------------
+Java Marks                 :77
+SQL Marks                  :99
+Web Technology Marks       :99
+Aptitude Marks              :90
+Communication Marks        :90
+Total Marks                :455
+Percentage                 :91.0
+Academic Result            :PASSED
+Grade                      :A+
+
+---------------- ATTENDANCE SUMMARY ------------------
+Classes Conducted          :100
+Classes Attended           :100
+Attendance Percentage      :100.0
+Attendance Status          :REGULAR
+
+---------------- ASSIGNMENT SUMMARY ------------------
+Valid Assignments          :2
+Assignment Total           :20
+Assignment Average         :10.0
+Assignment Status          :SATISFACTORY
+
+---------------- FEE SUMMARY -------------------------
+Base Semester Fee          :25000
+Scholarship Percentage     :10.0
+Scholarship Amount         :2500.0
+Final Payable Fee          :22500.0
+Amount Paid                :22500.0
+Fee Balance                :0.0
+Fee Status                 :PAID
+
+---------------- FINAL STATUS ------------------------
+Semester Clearance         :CLEARED FOR NEXT SEMESTER
+
+---------------- FAILED CONDITIONS -------------------
+NoNe
+
+---------------- RECOMMENDATIONS ---------------------
+Good performance. Continue maintaining your academic standards.
+========================================================

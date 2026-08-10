@@ -1,0 +1,76 @@
+Enter Student id: STU104
+Enter Full Name: joseph 
+Enter  age: 22
+Enter Email: joseph@gmail.com
+Enter Course Choice: 4
+Enter semester (1-8):  4
+Enter Carrer Goal:java developer
+Enter Java marks: 90
+Enter SQL marks: 90
+Enter Web Technology marks: 90
+Enter Aptitude marks: 90
+Enter Communication marks: 90
+enter total classes conducted: 100
+enter classes attended: 30
+totalAssignments: 5
+Enter assignment score 1: 10
+Enter assignment score 2: 10
+Enter assignment score 3: 10
+Enter assignment score 4: 10
+Enter assignment score 5: 10
+final amount after discount is: 45000.0
+Amount paid 40000
+========================================================
+                 STUDENT SEMESTER REPORT
+========================================================
+Student ID                 :STU104
+Student Name               :Joseph 
+Age                        :22
+Email                      :joseph@gmail.com
+Course                     :4
+Semester                   :4
+Career Goal                :java developer
+
+---------------- ACADEMIC SUMMARY --------------------
+Java Marks                 :90
+SQL Marks                  :90
+Web Technology Marks       :90
+Aptitude Marks              :90
+Communication Marks        :90
+Total Marks                :450
+Percentage                 :90.0
+Academic Result            :PASSED
+Grade                      :A+
+
+---------------- ATTENDANCE SUMMARY ------------------
+Classes Conducted          :100
+Classes Attended           :30
+Attendance Percentage      :30.0
+Attendance Status          :SHORTAGE
+
+---------------- ASSIGNMENT SUMMARY ------------------
+Valid Assignments          :5
+Assignment Total           :50
+Assignment Average         :10.0
+Assignment Status          :SATISFACTORY
+
+---------------- FEE SUMMARY -------------------------
+Base Semester Fee          :45000
+Scholarship Percentage     :0.0
+Scholarship Amount         :0.0
+Final Payable Fee          :45000.0
+Amount Paid                :40000.0
+Fee Balance                :5000.0
+Fee Status                 :PENDING
+
+---------------- FINAL STATUS ------------------------
+Semester Clearance         :ACTION REQUIRED
+
+---------------- FAILED CONDITIONS -------------------
+Attendance is below 75%
+Fee payment is pending
+
+---------------- RECOMMENDATIONS ---------------------
+Maintain attendance above 75%.
+Clear the pending semester fee.
+========================================================
